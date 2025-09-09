@@ -1,5 +1,5 @@
 # CodeAlpha_Task4_DockerWebServer
-[![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/ashwin-CloudCraft/CodeAlpha_Task4_DockerWebServer)
+
 CodeAlpha DevOps Internship Task 4 – Docker Web Server
 
 ✅ Task 4: Docker Web Server
@@ -28,12 +28,7 @@ If this is correct, let me know — then we’ll review Task 1 and help you crea
 
 
 
-You said:
-for them write readme
 
-
-ChatGPT said:
-Here’s a well-written, professional README.md for your Task 4: Docker Web Server project — perfect for your GitHub repo:
 
 markdown
 Copy
@@ -69,10 +64,7 @@ A custom HTML page (`index.html`) is served using an NGINX Docker container. Thi
 
 ## 🛠️ How to Run
 
-1. **Clone the repository**  
-   ```bash
-   git clone https://github.com/ashwin-CloudCraft/CodeAlpha_Task4_DockerWebServer.git
-   cd CodeAlpha_Task4_DockerWebServer
+
 Build the Docker image
 
 bash
@@ -90,12 +82,7 @@ Visit http://localhost:8080 in your browser.
 You should see:
 Hello from CodeAlpha Docker Web Server!
 
-📹 Demo Video
-https://www.linkedin.com/posts/ashwin-kale-332937265_codealpha-devops-docker-activity-7352621534294786048-KHQi?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEEZoBYBYU_54ZbHuFhMKo1IAHJFJvPCTP4
 
-📌 Author
-Ashwin Kale
-LinkedIn
 
 ⭐ Result
 ✅ Successfully created and ran a Dockerized web server
